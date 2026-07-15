@@ -1,0 +1,12 @@
+23:26:37.255 [main] DEBUG stepDefinitions.ExerciseSubmissionStep - Reached Method
+23:26:39.691 [main] DEBUG stepDefinitions.ExerciseSubmissionStep - URL Launched
+23:26:40.220 [main] DEBUG stepDefinitions.ExerciseSubmissionStep - Window Maximized
+23:27:15.181 [main] ERROR stepDefinitions.W3SchoolsCertProgStep - Exception occurred:no such element: Unable to locate element: {"method":"xpath","selector":"/h1[normalize-space()='Certification Course Catalog']"}
+  (Session info: chrome=150.0.7871.115)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [950ab8149ee9304039510b22d0c06cda, findElement {using=xpath, value=/h1[normalize-space()='Certification Course Catalog']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.115, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\vishnu\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56683}, goog:processID: 40776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56683/devtoo..., se:cdpVersion: 150.0.7871.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 950ab8149ee9304039510b22d0c06cda

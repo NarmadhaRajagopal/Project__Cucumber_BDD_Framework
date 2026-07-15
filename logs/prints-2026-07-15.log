@@ -1,0 +1,6 @@
+15:16:06.648 [TestNG-PoolService-1] DEBUG stepDefinitions.ExerciseSubmissionStep - URL Launched
+15:16:06.683 [TestNG-PoolService-4] DEBUG stepDefinitions.ExerciseSubmissionStep - Window Maximized
+15:16:06.906 [TestNG-PoolService-1] DEBUG stepDefinitions.ExerciseSubmissionStep - Window Maximized
+15:16:07.010 [TestNG-PoolService-2] DEBUG stepDefinitions.ExerciseSubmissionStep - Window Maximized
+15:17:04.018 [TestNG-PoolService-4] DEBUG stepDefinitions.W3SchoolsCertProgStep - true
+15:17:09.794 [TestNG-PoolService-3] DEBUG stepDefinitions.W3SchoolsCertProgStep - true

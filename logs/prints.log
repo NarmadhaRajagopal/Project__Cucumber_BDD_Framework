@@ -1,0 +1,5 @@
+15:17:37.437 [TestNG-PoolService-1] DEBUG stepDefinitions.ExerciseSubmissionStep - Expected Title: W3Schools Exercise
+15:17:37.442 [TestNG-PoolService-1] DEBUG stepDefinitions.ExerciseSubmissionStep - Actual Title: W3Schools Exercise
+15:17:38.246 [TestNG-PoolService-2] DEBUG stepDefinitions.ExerciseSubmissionStep - Expected Title: W3Schools Exercise
+15:17:38.247 [TestNG-PoolService-2] DEBUG stepDefinitions.ExerciseSubmissionStep - Actual Title: W3Schools Exercise
+15:17:47.097 [TestNG-PoolService-5] DEBUG stepDefinitions.W3SchoolsCertProgStep - There are no products matching your search

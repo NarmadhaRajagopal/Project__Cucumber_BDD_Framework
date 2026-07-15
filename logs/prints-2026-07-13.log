@@ -1,0 +1,5 @@
+12:20:11.071 [TestNG-PoolService-2] DEBUG stepDefinitions.ExerciseSubmissionStep - URL Launched
+12:20:11.175 [TestNG-PoolService-2] DEBUG stepDefinitions.ExerciseSubmissionStep - Window Maximized
+12:21:02.799 [TestNG-PoolService-1] DEBUG stepDefinitions.ExerciseSubmissionStep - Expected Title: W3Schools Exercise
+12:21:02.804 [TestNG-PoolService-1] DEBUG stepDefinitions.ExerciseSubmissionStep - Actual Title: W3Schools Exercise
+12:21:06.340 [TestNG-PoolService-2] DEBUG stepDefinitions.ExerciseSubmissionStep - Expected Title: W3Schools Exercise
